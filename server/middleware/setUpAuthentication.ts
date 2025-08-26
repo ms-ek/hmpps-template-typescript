@@ -57,7 +57,10 @@ export default function setupAuthentication() {
     })(req, res, next),
   )
 
-  const authUrl = config.apis.hmppsAuth.externalUrl
+  const authUrl = config.apis.hmppsAuth.url
+  console.log("auth URL", authUrl);
+  console.log("client secret", config.apis.hmppsAuth.authClientSecret);
+  console.log("client id", config.apis.hmppsAuth.authClientId);
   const authParameters = `client_id=${config.apis.hmppsAuth.authClientId}&redirect_uri=${config.ingressUrl}`
 
   router.use('/sign-out', (req, res, next) => {

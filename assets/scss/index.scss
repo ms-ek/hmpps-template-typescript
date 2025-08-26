@@ -9,3 +9,6 @@ $govuk-page-width: $moj-page-width;
 
 @import './components/header-bar';
 @import './overrides/local';
+
+@import '@ministryofjustice/hmpps-probation-frontend-components/dist/assets/footer';
+@import '@ministryofjustice/hmpps-probation-frontend-components/dist/assets/header';
